@@ -46,12 +46,12 @@
   },
   "hh-sitemap": {
     "name": "HH Sitemap",
-    "notes": "Schutz vor beschädigten Menüs, Keywords für neue Installationen standardmässig aus.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-sitemap-v1.2.5/hh-sitemap-1.2.5.zip",
-    "published": "2026-11-30 08:16:11",
-    "sha256": "3c9780eef2522a88a5156bf6caa2df6d83a4ce84dc35c983181ae4ae850cbf96",
-    "sig": "ZJudJtrm/SBAbs8MBh5B6H8Sn0OBLWsuhCIYVxe/sRShSPYbbRZBxW29AuaDp14F/7kYYKxTDBgvb9m9OGw3BA==",
-    "version": "1.2.5"
+    "notes": "Sicherheitsprüfung: Der Cache wird nur noch bei Änderungen an Inhalten geleert, die in der Sitemap vorkommen können, nicht mehr bei Kommentaren.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-sitemap-v1.2.6/hh-sitemap-1.2.6.zip",
+    "published": "2026-11-30 10:13:19",
+    "sha256": "cb7208f2df6bec5b1d5fbc3475e4de1c41fed56c686faad71f65eac2ace0f207",
+    "sig": "Ye81ZSq7KxSduZ4KBcPUuxZPeUdZf4LDGEyKTAIVt4nwHSW0wnw/Bu5c6RRTepqw8zJD400mQoHWwKMa+wnSAQ==",
+    "version": "1.2.6"
   },
   "hh-updater": {
     "name": "HH Updater",
