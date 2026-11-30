@@ -26,11 +26,12 @@
   },
   "hh-rappenrundung": {
     "name": "HH Rappenrundung",
-    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-rappenrundung-v1.2.2/hh-rappenrundung-1.2.2.zip",
-    "published": "2026-11-30 06:58:53",
-    "signature": "KocFnnjh5iIpe29QqYQkibTdOjIKGt6OcEnwQIn9ORS/5nLDgH7NK6XHL5StBIt/o0gPx1opmWbsE5odVbkQBw==",
-    "version": "1.2.2"
+    "notes": "Neu signiert für HH Updater 1.2.0, keine Änderung am Plugin.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-rappenrundung-v1.2.3/hh-rappenrundung-1.2.3.zip",
+    "published": "2026-11-30 07:34:09",
+    "sha256": "daf5b42fc4bb7aa41d907d7672807e98663558180d2db11a37ab715e1671a6d6",
+    "sig": "KfLfVVqo0UQHozMRKuEBck46wTXGE+M9KEUfvXOKWBIvSaUxfrxDWkiSv5HvoR9pS0lbW+MnMsXG5MrOrwTXCg==",
+    "version": "1.2.3"
   },
   "hh-search-replace": {
     "name": "HH Search & Replace",
