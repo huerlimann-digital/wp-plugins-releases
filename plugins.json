@@ -33,11 +33,12 @@
   },
   "hh-search-replace": {
     "name": "HH Search & Replace",
-    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.1/hh-search-replace-1.3.1.zip",
-    "published": "2026-11-30 06:58:37",
-    "signature": "RtQab7JFsrvvtoW9Rjp40DHBMTemVX9yA+AyCp0E6JBjBEHItMIyvtoRoJOaw9xUMnkYaAUmf3QmX4vdfwN0Bg==",
-    "version": "1.3.1"
+    "notes": "Sicherheitsupdate: auf Multisite nur für Super-Admins, Netzwerktabellen ausgeschlossen, ohne Recht für ungefiltertes HTML kein HTML im Ersatz.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.2/hh-search-replace-1.3.2.zip",
+    "published": "2026-11-30 07:33:52",
+    "sha256": "1971357f26d154f8372e7a8eb1b9e0c81277ca1f09bf3b6da19ba81ddbec7662",
+    "sig": "yikJm5Ststen5rPVyB8/jfp9WOysWoDTpmXUAG/Tq76Rd73OsX9nxrry8Uy56W0tP5dYrXqnHEVMPfQtiJIADA==",
+    "version": "1.3.2"
   },
   "hh-sitemap": {
     "name": "HH Sitemap",
