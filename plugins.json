@@ -19,11 +19,12 @@
   },
   "hh-mengenrabatte": {
     "name": "HH Mengenrabatte",
-    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-mengenrabatte-v1.0.1/hh-mengenrabatte-1.0.1.zip",
-    "published": "2026-11-30 06:59:09",
-    "signature": "6nWh7HFbifo8K6ApQJhiluyMripbRmXnN9hXnK75fybTWt/Qw1bqVVSYsGmww6yro0XgNWmXxo46dihs0/fOBA==",
-    "version": "1.0.1"
+    "notes": "MWST-Korrektur des Rabatts nur noch auf rabattberechtigte Artikel und ihren Steuersatz, Betrag auf Rappen gerundet, Rabatt nur in der Shop-Währung.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-mengenrabatte-v1.0.2/hh-mengenrabatte-1.0.2.zip",
+    "published": "2026-11-30 07:34:26",
+    "sha256": "ca95b5d268a9aa8b7b780322db067c977fcaa18ea4862ec119c1efa336fb3d30",
+    "sig": "1tc2CRZsCEuRFXdntiQnoHE1HQIehS2VgkRsYfDEHVJMXkDWgj6crVOvxxuiA21MLJtL706xw0MvZ9KT6dXHCw==",
+    "version": "1.0.2"
   },
   "hh-rappenrundung": {
     "name": "HH Rappenrundung",
