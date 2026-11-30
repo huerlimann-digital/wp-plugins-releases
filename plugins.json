@@ -37,12 +37,12 @@
   },
   "hh-search-replace": {
     "name": "HH Search & Replace",
-    "notes": "Hinweis, wenn das Plugin wegen fehlendem Recht für ungefiltertes HTML ausgeblendet ist.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.5/hh-search-replace-1.3.5.zip",
-    "published": "2026-11-30 09:02:56",
-    "sha256": "6585ec6596d317af4dc6dc4fe91c4924f0257eff9122940b7665b27e1638ffe0",
-    "sig": "KNCidDOcvoETyZbK6hvkTDBnaNmELOWo7OcyIjq7VrXZHEYhqpAEa1ek7/F1PnUhWmq6n24i5sYksSHlt1uOAw==",
-    "version": "1.3.5"
+    "notes": "Sicherheitsprüfung: Ein durch einen neuen Lauf verdrängter Lauf wird als abgebrochen protokolliert und lässt sich rückgängig machen. Ein Abbruch greift vor jedem Batch.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.6/hh-search-replace-1.3.6.zip",
+    "published": "2026-11-30 09:43:51",
+    "sha256": "5f6a63d0158049d54705080cc9ff5b7045ee676a04c24a2ee1f82f5c480b1d52",
+    "sig": "ZVg3FrV8RXiaaR2TikAyYRIwu5xaO6xZp8SRlhWvuROIVuGOh21GDiOS/OD8L+hdAc98VNwIRzyEgfM+4QDQDA==",
+    "version": "1.3.6"
   },
   "hh-sitemap": {
     "name": "HH Sitemap",
