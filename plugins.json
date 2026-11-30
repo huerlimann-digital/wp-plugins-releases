@@ -37,12 +37,12 @@
   },
   "hh-search-replace": {
     "name": "HH Search & Replace",
-    "notes": "Sicherheitsupdate: nur noch für Benutzer mit dem Recht für ungefiltertes HTML, Pfadregeln ohne fremde Hosts.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.3/hh-search-replace-1.3.3.zip",
-    "published": "2026-11-30 08:16:24",
-    "sha256": "57f429639d5f57a5e646c7f6e779325a32b6bd67f2a130b80b03b87cfae16b4a",
-    "sig": "0Ef9RA0j4sXZKYLuMaf4pqSYUt34AZ0NtQIKY3PnNYd7+h4RNayfB7K3kHJ1DqhC9AZSRjutEDVADqil0NArBg==",
-    "version": "1.3.3"
+    "notes": "Abbrechen stoppt einen laufenden Ersetzungslauf zuverlässig. Pfadregeln können keine Links auf fremde Websites mehr erzeugen. Das Protokoll eines aktiven Laufs lässt sich nicht löschen.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.4/hh-search-replace-1.3.4.zip",
+    "published": "2026-11-30 08:47:30",
+    "sha256": "2c058a304b128aad249a8271a93d8a67ca9c4ae997149434fa23c96ce9cff746",
+    "sig": "pW3tg6WGyPbHPnvpbXBxc+BivTZsbyK3NTCseqWIB8OB03ryakF7gb5xW1uiV1xxO2Y13GvrB6YRPAno34krCA==",
+    "version": "1.3.4"
   },
   "hh-sitemap": {
     "name": "HH Sitemap",
