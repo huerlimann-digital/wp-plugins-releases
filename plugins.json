@@ -19,12 +19,12 @@
   },
   "hh-mengenrabatte": {
     "name": "HH Mengenrabatte",
-    "notes": "Sicherheitsprüfung: Die gesicherte MWST der Rabattzeile wird jetzt auch im Block-Checkout übernommen und nach Änderungen von Positionen, Rabatt, Steuerort oder Steuersatz nicht mehr eingesetzt.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-mengenrabatte-v1.0.7/hh-mengenrabatte-1.0.7.zip",
-    "published": "2026-11-30 10:12:27",
-    "sha256": "eab46127a92cdd9baf12b5fc97e55c280366e432831706afcf9818b56f33da7f",
-    "sig": "g7wWAnrpcdJQnt47xudXH/5ip/6yRFaP43XuUoKg2Ev4ysEMPDJbR3yr9NIHha74IyaTGhUu57LECZaR2MGSDQ==",
-    "version": "1.0.7"
+    "notes": "Sicherheitsprüfung: Im Block-Checkout wird die Rabattzeile nach jeder Änderung am Warenkorb neu angelegt, damit die MWST-Verteilung stimmt.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-mengenrabatte-v1.0.8/hh-mengenrabatte-1.0.8.zip",
+    "published": "2026-11-30 10:57:47",
+    "sha256": "dd9fb72d25ad62eae4b81ca524ae7e9b556ae514f49f0dc0d021b3cfd1b0a98d",
+    "sig": "myb42Pj4sVSRFKIwcwyl/v1JJY9GzvsNn3lwxXwz//kmlZKNCpgusVq6Bs4rUe89xl0bUru1csJKCYNrk9W5AA==",
+    "version": "1.0.8"
   },
   "hh-rappenrundung": {
     "name": "HH Rappenrundung",
