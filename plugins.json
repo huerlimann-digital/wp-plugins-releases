@@ -7,6 +7,14 @@
     "signature": "Uy4fpEZ9Vm+m25BbgMB9LMIgF3sPlu0J2+rMmD79MRjhu5uK7LWHHt6jgjAcOLVRb9TOqTjJ08ba7kCsvHwJAg==",
     "version": "3.2.2"
   },
+  "hh-rappenrundung": {
+    "name": "HH Rappenrundung",
+    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-rappenrundung-v1.2.2/hh-rappenrundung-1.2.2.zip",
+    "published": "2026-11-30 06:58:53",
+    "signature": "KocFnnjh5iIpe29QqYQkibTdOjIKGt6OcEnwQIn9ORS/5nLDgH7NK6XHL5StBIt/o0gPx1opmWbsE5odVbkQBw==",
+    "version": "1.2.2"
+  },
   "hh-search-replace": {
     "name": "HH Search & Replace",
     "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
