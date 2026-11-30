@@ -1,4 +1,12 @@
 {
+  "hh-avada-forms-exporter": {
+    "name": "HH Avada Forms Exporter",
+    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-avada-forms-exporter-v3.2.2/hh-avada-forms-exporter-3.2.2.zip",
+    "published": "2026-11-30 06:58:45",
+    "signature": "Uy4fpEZ9Vm+m25BbgMB9LMIgF3sPlu0J2+rMmD79MRjhu5uK7LWHHt6jgjAcOLVRb9TOqTjJ08ba7kCsvHwJAg==",
+    "version": "3.2.2"
+  },
   "hh-search-replace": {
     "name": "HH Search & Replace",
     "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
