@@ -1,12 +1,12 @@
 {
   "hh-avada-forms-exporter": {
     "name": "HH Avada Forms Exporter",
-    "notes": "CSV-Export schützt auch, wenn Excel mit Komma als Trennzeichen öffnet.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-avada-forms-exporter-v3.2.5/hh-avada-forms-exporter-3.2.5.zip",
-    "published": "2026-11-30 09:02:29",
-    "sha256": "ac197f1f9b41da9db6e7f7a8421e8026747ede300c45de13d41987dcfff5c22e",
-    "sig": "3YJDvFcTW2UvIpnmYpXqf8E3VPY286f0aR1ZGHXYO3SXVzMIAR2HyNPtvSxuTo9JXrDaQbF+pTTtJbCtVZObAA==",
-    "version": "3.2.5"
+    "notes": "Sicherheitsprüfung: CSV-Formelschutz auch nach Anführungszeichen und ohne NUL-Bytes.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-avada-forms-exporter-v3.2.6/hh-avada-forms-exporter-3.2.6.zip",
+    "published": "2026-11-30 09:44:04",
+    "sha256": "bc2ac103243300d10ebaeae943d1eb9d4a5747bad9996c55d21563d3d46673d1",
+    "sig": "7i3VSMDihu1yoqFIrHzFjHAwtv2E24W50pMPcYej1yEuPbnZr8dbf5JXd+2vI+rMv7o2IJhrFurpk4GaHL5eBg==",
+    "version": "3.2.6"
   },
   "hh-free-shipping-progress-bar": {
     "name": "HH Gratis-Versand Fortschrittsbalken",
