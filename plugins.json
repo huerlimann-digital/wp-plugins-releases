@@ -19,12 +19,12 @@
   },
   "hh-mengenrabatte": {
     "name": "HH Mengenrabatte",
-    "notes": "Die MWST der Rabattzeile bleibt erhalten, wenn eine Bestellung neu berechnet wird.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-mengenrabatte-v1.0.4/hh-mengenrabatte-1.0.4.zip",
-    "published": "2026-11-30 08:47:43",
-    "sha256": "29e7bc80769e0c222029e1c4e3bc3af030bd8cbe426960cc586b6af77d5e1a02",
-    "sig": "AvczmszPaA8nsGYNj+3XvhPle6sjYVUd/BmHMOMaESscstSEbwpvxbzzGAkERxf/T9GGeXoRdhleuLSWW5IvBg==",
-    "version": "1.0.4"
+    "notes": "MWST stimmt auch, wenn WooCommerce den Rabatt kürzt und mehrere Steuersätze im Warenkorb sind.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-mengenrabatte-v1.0.5/hh-mengenrabatte-1.0.5.zip",
+    "published": "2026-11-30 09:02:42",
+    "sha256": "ac76412a1a8691489b4f1faaefdbfbbb8b2d30fe00abb1e8a84b9b79754b5f99",
+    "sig": "FOnNFQVjPAWBCsgE/g/RZqCXUM504/QcThQEg/Dt9H5Fbwa5oS7pu8sEbs5vCm0jXI2p31eJ5PnwlO1B4utrDQ==",
+    "version": "1.0.5"
   },
   "hh-rappenrundung": {
     "name": "HH Rappenrundung",
