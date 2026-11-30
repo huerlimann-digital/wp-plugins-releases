@@ -55,11 +55,11 @@
   },
   "hh-updater": {
     "name": "HH Updater",
-    "notes": "Sicherheitsupdate: Signatur gilt jetzt für Plugin, Version und Prüfsumme der ZIP-Datei. Kein Downgrade und kein Tausch eines Plugins möglich, automatische Updates gesperrt, jedes Paket wird vor der Installation geprüft.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.2.0/hh-updater-1.2.0.zip",
-    "published": "2026-11-30 07:33:35",
-    "sha256": "844057cfcfb14a6ecac57bd3ed12f328ebc71aaffcb178dd224edce3bccf9ee4",
-    "sig": "foZhom7bxZ+GfQf1IT1AI6gUkzsRtNWqfu9z7MxsuAQXsVA/HRT73QqFXVQWBaw7CmppjWZyzBqlavXJhyIZBg==",
-    "version": "1.2.0"
+    "notes": "Sicherheitsupdate: Auch Plugin hochladen und WP-CLI werden geprüft, kein Rollback auf ältere Versionen, nur Plugins mit signiertem Release werden übernommen, auf Multisite nur netzwerkweit.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.3.0/hh-updater-1.3.0.zip",
+    "published": "2026-11-30 08:15:57",
+    "sha256": "0d7d749f7155cedd8304e3f6d4c511a1c495d122b90d45698b851ce5527170a2",
+    "sig": "bwK7QjPwLsXDxFl8bGOermZrUEHfVmunaTL/xcKYbL1hcmAPk0twNYAmtMCvs4m+AnWOB7iJDYEegHBUU/ybAA==",
+    "version": "1.3.0"
   }
 }
