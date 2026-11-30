@@ -1,4 +1,12 @@
 {
+  "hh-sitemap": {
+    "name": "HH Sitemap",
+    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung gegenüber 1.2.1.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-sitemap-v1.2.3/hh-sitemap-1.2.3.zip",
+    "published": "2026-11-30 06:53:51",
+    "signature": "YLCzFkKtgTe59BcZPDr7IA2x5PGouDpeiQFBnyGUSBow+Kjj6zG5jPSyu+plbgYhA5ml/iVxQurClzsf1gZiAw==",
+    "version": "1.2.3"
+  },
   "hh-updater": {
     "name": "HH Updater",
     "notes": "Updates kommen direkt aus dem öffentlichen Release-Repo auf GitHub, ohne eigenen Server. Übernimmt auch ältere Installationen unserer Plugins ohne Update URI.",
