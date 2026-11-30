@@ -55,11 +55,11 @@
   },
   "hh-updater": {
     "name": "HH Updater",
-    "notes": "Downloads mit Grössenlimit von 20 MB.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.4.1/hh-updater-1.4.1.zip",
-    "published": "2026-11-30 09:02:15",
-    "sha256": "b815196b3d90a2c49f1f95d7f985997af77b4da662e59fabad948bfbae6ec414",
-    "sig": "wldQUewglbkZyBWXjWgyc04RN2tV6bLzvzGd9AWt0OpsXN4ccDvWoqK0Lb7xzN+x7bqX6bm3p4cJq/yOJ6X6Dg==",
-    "version": "1.4.1"
+    "notes": "Sicherheitsprüfung: glob()-Fehler abgefangen, klare Meldung für nicht mehr veröffentlichte Plugins, «Erneut prüfen» lädt die Liste sicher neu.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.4.2/hh-updater-1.4.2.zip",
+    "published": "2026-11-30 09:43:08",
+    "sha256": "ff0287665b975986d0dd9c58b0f46e58056b598d21ed96cfd8494d5f1c495be9",
+    "sig": "XdIHFf9eQ75Pe/SSSEpYh3CfDl5Tn+kN/EUY6X23pP+lBDfR/f1aY/ykXpD9zgS0uHt4m+M50HvCY37KNRYzCQ==",
+    "version": "1.4.2"
   }
 }
