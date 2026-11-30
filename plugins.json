@@ -10,11 +10,12 @@
   },
   "hh-free-shipping-progress-bar": {
     "name": "HH Gratis-Versand Fortschrittsbalken",
-    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-free-shipping-progress-bar-v1.3.1/hh-free-shipping-progress-bar-1.3.1.zip",
-    "published": "2026-11-30 06:59:01",
-    "signature": "fxjlxxxqMl1Fmpimz5McdoFa+P5PZa9mb91tHCscMq4pMV56jX31P+gjaK8kT52+jykbUElcVpvUF9KVb9PYDw==",
-    "version": "1.3.1"
+    "notes": "Ein Prozentzeichen im Hinweistext führt nicht mehr zu einem Fehler in Warenkorb und Kasse.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-free-shipping-progress-bar-v1.3.2/hh-free-shipping-progress-bar-1.3.2.zip",
+    "published": "2026-11-30 07:34:17",
+    "sha256": "3739b3a66b005cbf51148036038e089829b433d29e3770ff1803ad08efbdfd37",
+    "sig": "H6RbaNXaxuJfzlb8iY94WE9vxwp9NTaI6PlCfCl65OVv6JYoC7XpQiK+5wah5VQDtwOKuDt9AmVF5ko3Mh+9Bw==",
+    "version": "1.3.2"
   },
   "hh-mengenrabatte": {
     "name": "HH Mengenrabatte",
