@@ -55,11 +55,11 @@
   },
   "hh-updater": {
     "name": "HH Updater",
-    "notes": "Sicherheitsprüfung: glob()-Fehler abgefangen, klare Meldung für nicht mehr veröffentlichte Plugins, «Erneut prüfen» lädt die Liste sicher neu.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.4.2/hh-updater-1.4.2.zip",
-    "published": "2026-11-30 09:43:08",
-    "sha256": "ff0287665b975986d0dd9c58b0f46e58056b598d21ed96cfd8494d5f1c495be9",
-    "sig": "XdIHFf9eQ75Pe/SSSEpYh3CfDl5Tn+kN/EUY6X23pP+lBDfR/f1aY/ykXpD9zgS0uHt4m+M50HvCY37KNRYzCQ==",
-    "version": "1.4.2"
+    "notes": "Sicherheitsprüfung: Meldungen nach Grund; bei möglicherweise manipulierten Einträgen nie Rat zum Umgehen; fehlende Einträge laden die Liste neu.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.4.3/hh-updater-1.4.3.zip",
+    "published": "2026-11-30 10:12:40",
+    "sha256": "5c65ece9361338e249527ec6f055bb86f8766dc7858744b7bcd86c191c406f42",
+    "sig": "RFGTqdhctRvFZOjyG3VWWo/jlOTSum1uFV+y7i5PbYBFR4WsrriU2ZQ88cnF7OgjtGkjMyl4pShwXlE6IZpTCg==",
+    "version": "1.4.3"
   }
 }
