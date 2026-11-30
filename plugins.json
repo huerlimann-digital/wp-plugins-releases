@@ -1,4 +1,12 @@
 {
+  "hh-search-replace": {
+    "name": "HH Search & Replace",
+    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.1/hh-search-replace-1.3.1.zip",
+    "published": "2026-11-30 06:58:37",
+    "signature": "RtQab7JFsrvvtoW9Rjp40DHBMTemVX9yA+AyCp0E6JBjBEHItMIyvtoRoJOaw9xUMnkYaAUmf3QmX4vdfwN0Bg==",
+    "version": "1.3.1"
+  },
   "hh-sitemap": {
     "name": "HH Sitemap",
     "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung gegenüber 1.2.1.",
