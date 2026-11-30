@@ -55,11 +55,11 @@
   },
   "hh-updater": {
     "name": "HH Updater",
-    "notes": "Behebt einen möglichen Ausfall der Website, wenn HH Updater doppelt vorhanden ist. Unsere Plugins bleiben geschützt, auch wenn die Versionsliste kurz nicht erreichbar ist. Auf Multisite nur netzwerkweit.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.4.0/hh-updater-1.4.0.zip",
-    "published": "2026-11-30 08:47:17",
-    "sha256": "8570a7198ed2ab725d5044b1ba168c791e30db1192b38188c5363be091f2cc17",
-    "sig": "jbnPqc/cYfX6sM1kySdw+7x00wuEWOy5TO8H4GEl4B5eNj09l+BNZQ9GLV8ZEFTdvSsSNvKgpNpGSd4uLBx8Bw==",
-    "version": "1.4.0"
+    "notes": "Downloads mit Grössenlimit von 20 MB.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.4.1/hh-updater-1.4.1.zip",
+    "published": "2026-11-30 09:02:15",
+    "sha256": "b815196b3d90a2c49f1f95d7f985997af77b4da662e59fabad948bfbae6ec414",
+    "sig": "wldQUewglbkZyBWXjWgyc04RN2tV6bLzvzGd9AWt0OpsXN4ccDvWoqK0Lb7xzN+x7bqX6bm3p4cJq/yOJ6X6Dg==",
+    "version": "1.4.1"
   }
 }
