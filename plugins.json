@@ -19,12 +19,12 @@
   },
   "hh-mengenrabatte": {
     "name": "HH Mengenrabatte",
-    "notes": "Keine MWST-Korrektur bei MWST-befreiten Kunden, Steuer passt auch bei gekürztem Rabatt, feste ID der Rabattzeile.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-mengenrabatte-v1.0.3/hh-mengenrabatte-1.0.3.zip",
-    "published": "2026-11-30 08:17:02",
-    "sha256": "3afa926cdfb14b6eca640ab8cf0234a5b685bc1c32e00dcb190dde365aca8243",
-    "sig": "yqUXY236vsEMYFxMDNssv6BWHhxr5eezLqgSp/N1Oqfa3nN6hvHPNyQ8SmTKzri+dcXe8b75MN8Mw+e7hmOUCA==",
-    "version": "1.0.3"
+    "notes": "Die MWST der Rabattzeile bleibt erhalten, wenn eine Bestellung neu berechnet wird.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-mengenrabatte-v1.0.4/hh-mengenrabatte-1.0.4.zip",
+    "published": "2026-11-30 08:47:43",
+    "sha256": "29e7bc80769e0c222029e1c4e3bc3af030bd8cbe426960cc586b6af77d5e1a02",
+    "sig": "AvczmszPaA8nsGYNj+3XvhPle6sjYVUd/BmHMOMaESscstSEbwpvxbzzGAkERxf/T9GGeXoRdhleuLSWW5IvBg==",
+    "version": "1.0.4"
   },
   "hh-rappenrundung": {
     "name": "HH Rappenrundung",
