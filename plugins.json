@@ -1,11 +1,12 @@
 {
   "hh-avada-forms-exporter": {
     "name": "HH Avada Forms Exporter",
-    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-avada-forms-exporter-v3.2.2/hh-avada-forms-exporter-3.2.2.zip",
-    "published": "2026-11-30 06:58:45",
-    "signature": "Uy4fpEZ9Vm+m25BbgMB9LMIgF3sPlu0J2+rMmD79MRjhu5uK7LWHHt6jgjAcOLVRb9TOqTjJ08ba7kCsvHwJAg==",
-    "version": "3.2.2"
+    "notes": "Sicherheitsupdate: Formeln in CSV-Zellen werden entschärft, Telefonnummern bleiben unverändert. Nur noch Tabellen der eigenen Website.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-avada-forms-exporter-v3.2.3/hh-avada-forms-exporter-3.2.3.zip",
+    "published": "2026-11-30 07:34:01",
+    "sha256": "a5ea7b7da641e2f37254587995ba1ca753679bea9931a12fde6525f6a03d5dbb",
+    "sig": "K1tq+CNU+FzII4cq2N0RV2hY7/Hjsau46VF0W1f+/gaSzQsv/DdU7czmrBvUX7uUu24aSV1/+j+/oqebzXTfAw==",
+    "version": "3.2.3"
   },
   "hh-free-shipping-progress-bar": {
     "name": "HH Gratis-Versand Fortschrittsbalken",
