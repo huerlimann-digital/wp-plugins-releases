@@ -55,11 +55,11 @@
   },
   "hh-updater": {
     "name": "HH Updater",
-    "notes": "Sicherheitsupdate: Auch Plugin hochladen und WP-CLI werden geprüft, kein Rollback auf ältere Versionen, nur Plugins mit signiertem Release werden übernommen, auf Multisite nur netzwerkweit.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.3.0/hh-updater-1.3.0.zip",
-    "published": "2026-11-30 08:15:57",
-    "sha256": "0d7d749f7155cedd8304e3f6d4c511a1c495d122b90d45698b851ce5527170a2",
-    "sig": "bwK7QjPwLsXDxFl8bGOermZrUEHfVmunaTL/xcKYbL1hcmAPk0twNYAmtMCvs4m+AnWOB7iJDYEegHBUU/ybAA==",
-    "version": "1.3.0"
+    "notes": "Behebt einen möglichen Ausfall der Website, wenn HH Updater doppelt vorhanden ist. Unsere Plugins bleiben geschützt, auch wenn die Versionsliste kurz nicht erreichbar ist. Auf Multisite nur netzwerkweit.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.4.0/hh-updater-1.4.0.zip",
+    "published": "2026-11-30 08:47:17",
+    "sha256": "8570a7198ed2ab725d5044b1ba168c791e30db1192b38188c5363be091f2cc17",
+    "sig": "jbnPqc/cYfX6sM1kySdw+7x00wuEWOy5TO8H4GEl4B5eNj09l+BNZQ9GLV8ZEFTdvSsSNvKgpNpGSd4uLBx8Bw==",
+    "version": "1.4.0"
   }
 }
