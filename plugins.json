@@ -10,12 +10,12 @@
   },
   "hh-free-shipping-progress-bar": {
     "name": "HH Gratis-Versand Fortschrittsbalken",
-    "notes": "Shop-Manager können die Einstellungen speichern.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-free-shipping-progress-bar-v1.3.3/hh-free-shipping-progress-bar-1.3.3.zip",
-    "published": "2026-11-30 08:16:49",
-    "sha256": "096cb9169bdf7f77ee04ac274f63e34111c25e0bb8979fb23fa0afe34eb82fd0",
-    "sig": "E7dQfvBiGINr3+KNVr8U6JlEYUgCJgLqUJ1T3pIlmNtv2FxoV074rIiXBhjM6mMHmO5ZoQ/6lw/HyJfMOB01Dg==",
-    "version": "1.3.3"
+    "notes": "Benötigt jetzt ausdrücklich WooCommerce (Requires Plugins).",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-free-shipping-progress-bar-v1.3.4/hh-free-shipping-progress-bar-1.3.4.zip",
+    "published": "2026-11-30 09:44:18",
+    "sha256": "206aea4d3ec7c643a9504f6a84bfc24a77738649278c72617c8a4e49b9623b71",
+    "sig": "VNHUN5bh93CfoQWrqE41pv1aZ57sDKMJ+5M88yHOrCLkV3mUlTraZPip0PmFcydCmLsZBvsMJhUXOC/ATNXKDg==",
+    "version": "1.3.4"
   },
   "hh-mengenrabatte": {
     "name": "HH Mengenrabatte",
