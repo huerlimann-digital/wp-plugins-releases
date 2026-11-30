@@ -49,10 +49,11 @@
   },
   "hh-updater": {
     "name": "HH Updater",
-    "notes": "Updates kommen direkt aus dem öffentlichen Release-Repo auf GitHub, ohne eigenen Server. Übernimmt auch ältere Installationen unserer Plugins ohne Update URI.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.1.0/hh-updater-1.1.0.zip",
-    "published": "2026-11-30 06:53:42",
-    "signature": "qRQfnqslMH0P9NbF45zTymin1CKO2JCcvJxAUQ6PId3h1ufGmJA+rAWMbvGhqGTduU6KgXd0pXUwoD00xPX3CQ==",
-    "version": "1.1.0"
+    "notes": "Sicherheitsupdate: Signatur gilt jetzt für Plugin, Version und Prüfsumme der ZIP-Datei. Kein Downgrade und kein Tausch eines Plugins möglich, automatische Updates gesperrt, jedes Paket wird vor der Installation geprüft.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-updater-v1.2.0/hh-updater-1.2.0.zip",
+    "published": "2026-11-30 07:33:35",
+    "sha256": "844057cfcfb14a6ecac57bd3ed12f328ebc71aaffcb178dd224edce3bccf9ee4",
+    "sig": "foZhom7bxZ+GfQf1IT1AI6gUkzsRtNWqfu9z7MxsuAQXsVA/HRT73QqFXVQWBaw7CmppjWZyzBqlavXJhyIZBg==",
+    "version": "1.2.0"
   }
 }
