@@ -1,12 +1,12 @@
 {
   "hh-avada-forms-exporter": {
     "name": "HH Avada Forms Exporter",
-    "notes": "Sicherheitsprüfung: CSV-Formelschutz auch am Wertanfang; sehr lange Werte werden auf 32 000 Zeichen gekürzt.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-avada-forms-exporter-v3.2.7/hh-avada-forms-exporter-3.2.7.zip",
-    "published": "2026-11-30 10:13:06",
-    "sha256": "feca005e4f7508c4cb81045a13aa7f552f3b36114de8bcc0aad7a9f37aaeb075",
-    "sig": "eiTN9lQolPjv5hktsvN9nnXKUngQq2eEyrAJM5YiUWDzG9YDPBOVFPWzWpU3gdwHWQ9+V+41lyQu/ClAA6T6Bw==",
-    "version": "3.2.7"
+    "notes": "Sicherheitsprüfung: CSV-Kürzung nach dem Maskieren und nach Bytes; Telefon-Ausnahme nur bis 30 Zeichen.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-avada-forms-exporter-v3.2.9/hh-avada-forms-exporter-3.2.9.zip",
+    "published": "2026-11-30 10:58:13",
+    "sha256": "289e5e01d12b0b75d39e441aed6b81476aa608fe5b788a1ad866abfef993aba5",
+    "sig": "nRjWehqoiR33d7qpCFjTK8Kh2tGlI4Cmg3NAEwZ+iGwkUhyFFuOdPcZ5zwZuroFh4jHRm/T6GXGMGP55sHnNDA==",
+    "version": "3.2.9"
   },
   "hh-free-shipping-progress-bar": {
     "name": "HH Gratis-Versand Fortschrittsbalken",
