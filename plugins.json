@@ -46,12 +46,12 @@
   },
   "hh-sitemap": {
     "name": "HH Sitemap",
-    "notes": "Leere Sitemap wird nicht mehr zwischengespeichert, damit der Hinweis für Admins nie bei Besuchern erscheint.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-sitemap-v1.2.4/hh-sitemap-1.2.4.zip",
-    "published": "2026-11-30 07:33:44",
-    "sha256": "14ab50eadea4524c15e60b3036a142fdafdcd4a61a4c7373cbf36d6b6f851244",
-    "sig": "Y6yi2jtro8m4tqqLvS/rB+BR8nvAjdXZuuDhEnDTkzcxKS6Wu0ElwqhRwU8UmeqwbrRe/sEP29jpWzpdXlQ8Aw==",
-    "version": "1.2.4"
+    "notes": "Schutz vor beschädigten Menüs, Keywords für neue Installationen standardmässig aus.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-sitemap-v1.2.5/hh-sitemap-1.2.5.zip",
+    "published": "2026-11-30 08:16:11",
+    "sha256": "3c9780eef2522a88a5156bf6caa2df6d83a4ce84dc35c983181ae4ae850cbf96",
+    "sig": "ZJudJtrm/SBAbs8MBh5B6H8Sn0OBLWsuhCIYVxe/sRShSPYbbRZBxW29AuaDp14F/7kYYKxTDBgvb9m9OGw3BA==",
+    "version": "1.2.5"
   },
   "hh-updater": {
     "name": "HH Updater",
