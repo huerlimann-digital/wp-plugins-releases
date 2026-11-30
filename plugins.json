@@ -7,6 +7,14 @@
     "signature": "Uy4fpEZ9Vm+m25BbgMB9LMIgF3sPlu0J2+rMmD79MRjhu5uK7LWHHt6jgjAcOLVRb9TOqTjJ08ba7kCsvHwJAg==",
     "version": "3.2.2"
   },
+  "hh-free-shipping-progress-bar": {
+    "name": "HH Gratis-Versand Fortschrittsbalken",
+    "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-free-shipping-progress-bar-v1.3.1/hh-free-shipping-progress-bar-1.3.1.zip",
+    "published": "2026-11-30 06:59:01",
+    "signature": "fxjlxxxqMl1Fmpimz5McdoFa+P5PZa9mb91tHCscMq4pMV56jX31P+gjaK8kT52+jykbUElcVpvUF9KVb9PYDw==",
+    "version": "1.3.1"
+  },
   "hh-rappenrundung": {
     "name": "HH Rappenrundung",
     "notes": "Update URI für HH Updater und Hinweis in der Plugin-Liste, wenn HH Updater fehlt. Sonst keine Änderung.",
