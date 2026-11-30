@@ -37,12 +37,12 @@
   },
   "hh-search-replace": {
     "name": "HH Search & Replace",
-    "notes": "Abbrechen stoppt einen laufenden Ersetzungslauf zuverlässig. Pfadregeln können keine Links auf fremde Websites mehr erzeugen. Das Protokoll eines aktiven Laufs lässt sich nicht löschen.",
-    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.4/hh-search-replace-1.3.4.zip",
-    "published": "2026-11-30 08:47:30",
-    "sha256": "2c058a304b128aad249a8271a93d8a67ca9c4ae997149434fa23c96ce9cff746",
-    "sig": "pW3tg6WGyPbHPnvpbXBxc+BivTZsbyK3NTCseqWIB8OB03ryakF7gb5xW1uiV1xxO2Y13GvrB6YRPAno34krCA==",
-    "version": "1.3.4"
+    "notes": "Hinweis, wenn das Plugin wegen fehlendem Recht für ungefiltertes HTML ausgeblendet ist.",
+    "package": "https://github.com/huerlimann-digital/wp-plugins-releases/releases/download/hh-search-replace-v1.3.5/hh-search-replace-1.3.5.zip",
+    "published": "2026-11-30 09:02:56",
+    "sha256": "6585ec6596d317af4dc6dc4fe91c4924f0257eff9122940b7665b27e1638ffe0",
+    "sig": "KNCidDOcvoETyZbK6hvkTDBnaNmELOWo7OcyIjq7VrXZHEYhqpAEa1ek7/F1PnUhWmq6n24i5sYksSHlt1uOAw==",
+    "version": "1.3.5"
   },
   "hh-sitemap": {
     "name": "HH Sitemap",
